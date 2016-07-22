@@ -1,0 +1,1 @@
+Welcome to the website wiki! This is where you can find information about the website. See the different pages about to learn more about the website design, both the architectural design and visual design.
